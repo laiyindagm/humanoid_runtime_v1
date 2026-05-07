@@ -1,0 +1,10 @@
+patrol:
+  blocked_default_turn_deg: 90
+  stuck_turn_threshold: 3
+  stuck_force_forward_steps: 2
+  max_steps_per_segment: 20
+  max_total_segments: 50
+  loop_sleep_s: 0.5
+logging:
+  log_dir: logs/patrol
+  save_decision_images: false

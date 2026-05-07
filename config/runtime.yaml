@@ -1,0 +1,30 @@
+network_interface: eth10
+server_ip: 127.0.0.1
+img_port: "5555"
+cmd_port: "5557"
+rgb_width: 640
+rgb_height: 480
+rgb_fps: 30
+rgb_manual_exposure: false
+rgb_exposure_us: 50
+rgb_gain: 0
+lidar_pitch_deg: -22.044507806343795
+lidar_z_offset: 1.2384500516697403
+lidar_inverted: true
+enable_lidar: true
+enable_interaction: false
+interaction_detect_interval_s: 0.2
+interaction_cooldown_s: 10.0
+aggregator_poll_hz: 5.0
+log_dir: logs/runtime
+internnav:
+  model_path: /root/dualvln
+  device: cuda:0
+  resize_w: 384
+  resize_h: 384
+  num_history: 8
+  plan_step_gap: 4
+  max_linear_x: 0.3
+  max_angular_z: 0.4
+  save_debug: false
+  replay_output_dir: logs/internnav_replay
